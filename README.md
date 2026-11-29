@@ -35,7 +35,7 @@ Works in **Claude Code** and **Codex** (and any harness that supports the open A
 npx skills add carbiecarbie/prompt-loop
 ```
 
-Or copy this folder into:
+For a manual installation, copy the entire folder, including `agents/openai.yaml`, into:
 
 - Claude Code: `~/.claude/skills/prompt-loop/`
 - Codex: `~/.codex/skills/prompt-loop/`
@@ -44,16 +44,14 @@ Or copy this folder into:
 
 ### 1. Give it your prompt
 
-Paste the prompt, attach it, or point to a file, and ask for a loop. Any of these work:
+Invoke the skill by name, then paste the prompt, attach it, or give its file path.
 
-```
-/prompt-loop  (then paste the prompt)
-loop this prompt: <prompt>
-run the prompt in prompts/stage-0b.md until it's right
-faz um loop iterativo pra esse prompt: <prompt>
-```
+| Client | Example |
+|---|---|
+| Codex | `$prompt-loop Run the prompt in prompts/stage-0b.md.` |
+| Claude Code | `/prompt-loop Run the prompt in prompts/stage-0b.md.` |
 
-You don't have to name the skill — "loop", "iterate", "run until done", "keep going until it's right" trigger it.
+Ordinary requests to implement, test, or verify a result use the normal project workflow.
 
 ### 2. Pick a mode (or let it pick)
 

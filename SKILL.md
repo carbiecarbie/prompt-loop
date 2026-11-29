@@ -1,9 +1,12 @@
 ---
 name: prompt-loop
-description: Takes a prompt the user already wrote (pasted, attached, or a file path) and wraps it in the iterative loop that fits it best — coverage over a work list, test-and-fix, evidence gathering, draft-critique-revise, or prompt tuning — with checks and stop conditions derived from the prompt itself, then runs it (or, on request, returns the prompt with a portable loop protocol attached). Use whenever the user wants to "loop", "iterate", "run until done", "keep going until it's right", "make this prompt run in a loop", or hands over a ready prompt and asks for it to be executed thoroughly or self-checked — even if they don't say "loop". Works in Claude Code and Codex.
+description: Build or run an iterative protocol for a supplied prompt when the user explicitly invokes prompt-loop.
+disable-model-invocation: true
 ---
 
 # Prompt loop
+
+Invoke this skill explicitly with `$prompt-loop` in Codex or `/prompt-loop` in Claude Code. Ordinary requests to implement, test, verify results or keep working use the normal project workflow.
 
 The user brings a prompt they already wrote. Your job is to decide **how to iterate on it** — not to rewrite what it asks for. A good loop for a prompt is one where every check traces back to something the prompt says, every round leaves visible progress, and the loop stops for a reason you can name.
 
